@@ -1,0 +1,3 @@
+# does it have sense of self?
+# does it make questions?
+# ??????
